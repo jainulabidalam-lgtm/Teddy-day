@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Teddy Day ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Segoe UI", sans-serif;
+        overflow: hidden;
+    }
+
+    .scene {
+        text-align: center;
+    }
+
+    .teddy {
+        font-size: 6rem;
+        position: relative;
+        left: -120vw;
+        animation: runIn 3s ease-out forwards;
+    }
+
+    .hug {
+        animation: hug 1s infinite;
+    }
+
+    h1 {
+        margin-top: 20px;
+        color: #fff;
+        font-size: 2.2rem;
+        opacity: 0;
+        animation: textFade 1s ease forwards;
+        animation-delay: 3s;
+    }
+
+    p {
+        color: #fff;
+        font-size: 1.3rem;
+        opacity: 0;
+        animation: textFade 1s ease forwards;
+        animation-delay: 3.5s;
+    }
+
+    @keyframes runIn {
+        0% {
+            left: -120vw;
+        }
+        70% {
+            left: 10px;
+        }
+        100% {
+            left: 0;
+        }
+    }
+
+    @keyframes hug {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.15); }
+        100% { transform: scale(1); }
+    }
+
+    @keyframes textFade {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="scene">
+    <div id="teddy" class="teddy">🧸</div>
+    <h1>Happy Teddy Day ❤️</h1>
+    <p>Come here… lob 🤗</p>
+</div>
+
+<script>
+    setTimeout(() => {
+        document.getElementById("teddy").classList.add("hug");
+    }, 3000);
+</script>
+
+</body>
+</html>
